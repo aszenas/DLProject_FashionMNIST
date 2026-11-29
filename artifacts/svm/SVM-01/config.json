@@ -1,0 +1,14 @@
+{
+    "C": 0.1,
+    "gamma": "scale",
+    "tol": 0.001,
+    "max_iter": -1,
+    "cache_size": 1024,
+    "shrinking": true,
+    "class_weight": null,
+    "probability": false,
+    "standardize": false,
+    "pca_components": null,
+    "use_hog": false,
+    "seed": 42
+}
