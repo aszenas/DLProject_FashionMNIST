@@ -133,6 +133,19 @@ For detailed instructions, see:
 Results will be added after model training,
 hyperparameter optimization and final evaluation.
 
+## Usage
+
+## Usage
+
+After cloning the repository, follow the instructions provided
+in the **Reprodukálhatóság és futtatás** section of the final
+project documentation (Word document).
+
+This section contains detailed instructions for:
+
+- Creating and activating a local virtual environment
+- Installing the required dependencies
+
 ## Project Status
 
-Under development.
+Done.
